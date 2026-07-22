@@ -1,0 +1,50 @@
+.nahid{
+
+    text-align: center;
+    margin: 20px;
+    font-size: 20px;
+
+}
+input{
+    padding: 7px;
+    margin-left: 10px;
+    border-radius: 5px;
+    width: 300px;
+}
+.add-user{
+    padding: 8px 20px;
+    border-radius: 5px;
+    font-size: 15px;
+    background-color:rgb(64, 144, 64);
+    border: none;
+}
+.add-user:hover{
+    background-color: orangered;
+}
+.flex{
+    display: flex;
+    flex-wrap: wrap;
+}
+.edit{
+    margin: 0px 20px;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: tomato;
+}
+.edit:hover{
+    background-color: red;
+}
+article {
+  background: #111;
+  padding: 20px;
+  color: white;
+  margin-left: 20px;
+  margin-top: 5px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  width: 350px;
+  height: auto;
+  text-align: center;
+
+}
